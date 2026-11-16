@@ -23,5 +23,17 @@
 "Questions": "Are there any double spaces, subscript, superscript, typos, or capitalization issues in the text?",
 "Response": "No",
 "Answers": "None found."
-}
+},
+{
+    "Questions": "Confirm that updates on the brandap site align with the brand author's intended content, design, and functionality.",
+    "Response": "Yes",
+    "Answers": "Updates on the brandap site have been confirmed to match intended content, design, and functionality."
+  },
+  {
+    "Questions": "Verify that live environment updates faithfully reflect the brand author's content, design, and functionality.",
+    "Response": "Yes",
+    "Answers": "Live environment updates have been verified against the brand author's content, design, and functionality."
+  }
+
 ]
+
