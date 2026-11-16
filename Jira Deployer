@@ -43,5 +43,45 @@
   "Questions": "Is the \"assignee\" appropriate after movement of the request to next stage?",
   "Response": "Yes",
   "Answers": "proper movement"
-}
+},
+{
+    "Questions": "Note if the request refers to any dependencies on pages.",
+    "Response": "Yes",
+    "Answers": "Page dependencies checked and noted."
+  },
+  {
+    "Questions": "Confirm if the next steps have been documented in JIRA as appropriate.",
+    "Response": "No",
+    "Answers": "Not Required"
+  },
+  {
+    "Questions": "Verify the presence of the workflow URL in the designated URL section.",
+    "Response": "Yes",
+    "Answers": "Workflow URL verified in designated URL section."
+  },
+  {
+    "Questions": "Indicate whether the completion of the VDM workflow has been recorded if applicable.",
+    "Response": "Yes",
+    "Answers": "VDM workflow completion recorded."
+  },
+  {
+    "Questions": "Check that the assignee is correctly assigned after advancing to the next stage.",
+    "Response": "Yes",
+    "Answers": "Assignee checked and verified after advancing to next stage."
+  },
+  {
+    "Questions": "Indicate whether a note was dispatched to the client when necessary.",
+    "Response": "No",
+    "Answers": "Client note not required."
+  },
+  {
+    "Questions": "Confirm that the brief comprehensively covers all action items.",
+    "Response": "Yes",
+    "Answers": "Brief covers all action items."
+  },
+  {
+    "Questions": "Ensure comments made during Hold or Clarification are visible to all users.",
+    "Response": "Yes",
+    "Answers": "Hold and clarification comments verified visible to all users."
+  }
 ]
