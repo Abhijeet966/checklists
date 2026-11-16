@@ -33,6 +33,36 @@
     "Questions": "Verify that live environment updates faithfully reflect the brand author's content, design, and functionality.",
     "Response": "Yes",
     "Answers": "Live environment updates have been verified against the brand author's content, design, and functionality."
+  },
+{
+    "Questions": "Ensure the text's alignment, style, size, and color conform to the established design specifications.",
+    "Response": "Yes",
+    "Answers": "Text alignment, style, size, and color confirmed to conform to design specifications."
+  },
+  {
+    "Questions": "Inspect the text for errors such as additional spaces, subscripts, superscripts, typos, or incorrect capitalization.",
+    "Response": "No",
+    "Answers": "Text inspected; no typos, extra spaces, or formatting issues found."
+  },
+  {
+    "Questions": "Confirm the page displays the correct localized version of the text.",
+    "Response": "Yes",
+    "Answers": "Correct localized version of the text verified on the page."
+  },
+  {
+    "Questions": "Verify that the text has undergone a thorough accuracy assessment.",
+    "Response": "Yes",
+    "Answers": "Thorough accuracy assessment completed and verified."
+  },
+  {
+    "Questions": "Identify any issues with text overlapping on mobile device displays.",
+    "Response": "No",
+    "Answers": "no issues"
+  },
+  {
+    "Questions": "Indicate if self-quality checks were completed during the builder stage.",
+    "Response": "Yes",
+    "Answers": "Self-quality checks confirmed completed during the builder stage."
   }
 
 ]
