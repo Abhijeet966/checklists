@@ -83,5 +83,50 @@
     "Questions": "Ensure comments made during Hold or Clarification are visible to all users.",
     "Response": "Yes",
     "Answers": "Hold and clarification comments verified visible to all users."
+  },
+{
+    "Questions": "Indicate whether a separate note was forwarded to the Client or QA team.",
+    "Response": "Yes",
+    "Answers": "Note forwarded toQ A team."
+  },
+  {
+    "Questions": "State if the subsequent steps have been recorded in JIRA.",
+    "Response": "No",
+    "Answers": "NA"
+  },
+  {
+    "Questions": "Confirm the workflow URL is correctly placed in the assigned section.",
+    "Response": "Yes",
+    "Answers": "Workflow URL correctly placed in the assigned section."
+  },
+  {
+    "Questions": "Check the brief to verify inclusion of all action points.",
+    "Response": "Yes",
+    "Answers": "Brief verified to include all action points."
+  },
+  {
+    "Questions": "Indicate if the request includes references to page dependencies.",
+    "Response": "No",
+    "Answers": "No page  dependencies"
+  },
+  {
+    "Questions": "Make sure comments made during Hold or Clarification are accessible to all stakeholders.",
+    "Response": "Yes",
+    "Answers": "Hold and Clarification comments verified visible to all stakeholders."
+  },
+  {
+    "Questions": "Confirm the assignee is properly designated following stage progression.",
+    "Response": "Yes",
+    "Answers": "Assignee properly designated following stage progression."
+  },
+  {
+    "Questions": "State whether a note regarding VDM workflow completion has been included if applicable.",
+    "Response": "Yes",
+    "Answers": "VDM workflow completion note recorded."
+  },
+  {
+    "Questions": "Verify that the SOP includes the appropriate labels.",
+    "Response": "Yes",
+    "Answers": "SOP verified to include appropriate labels."
   }
 ]
