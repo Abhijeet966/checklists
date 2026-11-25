@@ -130,3 +130,45 @@
     "Answers": "SOP verified to include appropriate labels."
   }
 ]
+[
+  {
+    "Questions": "Confirm that the workflow URL is included in the specified URL section.",
+    "Response": "Yes",
+    "Answers": "Workflow URL confirmed in the specified URL section."
+  },
+  {
+    "Questions": "State if the completion of the VDM workflow has been documented when relevant.",
+    "Response": "Yes",
+    "Answers": "VDM workflow completion documented."
+  },
+  {
+    "Questions": "Ensure the brief thoroughly addresses every action item.",
+    "Response": "Yes",
+    "Answers": "Brief thoroughly addresses all action items."
+  },
+  {
+    "Questions": "Specify if a note has been sent to the client as required.",
+    "Response": "No",
+    "Answers": "Not required."
+  },
+  {
+    "Questions": "Confirm that comments from Hold or Clarification are accessible to all users.",
+    "Response": "No",
+    "Answers": "Did not keep on hold or on clarification."
+  },
+  {
+    "Questions": "Verify the correct assignment of the assignee after moving to the subsequent stage.",
+    "Response": "Yes",
+    "Answers": "Assignee correctly assigned for subsequent stage."
+  },
+  {
+    "Questions": "Mention whether the request includes references to page dependencies.",
+    "Response": "No",
+    "Answers": "No Page dependencies"
+  },
+  {
+    "Questions": "State whether the next steps are recorded in JIRA where applicable.",
+    "Response": "No",
+    "Answers": "Not applicable"
+  }
+]
