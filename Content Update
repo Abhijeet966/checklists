@@ -63,6 +63,86 @@
     "Questions": "Indicate if self-quality checks were completed during the builder stage.",
     "Response": "Yes",
     "Answers": "Self-quality checks confirmed completed during the builder stage."
+  },
+{
+    "Questions": "Verify that the VDM reflects the latest updates to the nameplate and model key.",
+    "Response": "Yes",
+    "Answers": "VDM verified to reflect the latest updates to the nameplate and model key."
+  },
+  {
+    "Questions": "Ensure the Workflow contains all required links.",
+    "Response": "Yes",
+    "Answers": "Workflow confirmed to contain all required links."
+  },
+  {
+    "Questions": "Confirm if the nameplate key or catalogue ID is displayed on the Select a Vehicle page.",
+    "Response": "Yes",
+    "Answers": "Nameplate key / catalogue ID confirmed displayed on the Select a Vehicle page."
+  },
+  {
+    "Questions": "Describe any changes applied to the nameplate key or catalogue ID on the Nameplate code page.",
+    "Response": "Yes",
+    "Answers": "Changes to the nameplate key / catalogue ID on the Nameplate code page verified and documented."
+  },
+  {
+    "Questions": "Specify if the self QA process has been completed.",
+    "Response": "Yes",
+    "Answers": "Self QA process completed."
+  },
+  {
+    "Questions": "Check that the Workflow URL is included in the URL section.",
+    "Response": "Yes",
+    "Answers": "Workflow URL verified in the URL section."
+  },
+  {
+    "Questions": "Document any recent updates to the API page keys.",
+    "Response": "Yes",
+    "Answers": "Recent updates to the API page keys documented."
+  },
+{
+    "Questions": "Review the brief to confirm all action points are included.",
+    "Response": "Yes",
+    "Answers": "Brief reviewed; confirmed all action points are included."
+  },
+  {
+    "Questions": "State if the subsequent steps have been recorded in JIRA.",
+    "Response": "Yes",
+    "Answers": "Subsequent steps recorded in Jira."
+  },
+  {
+    "Questions": "Indicate whether a separate note was forwarded to the Client or QA team.",
+    "Response": "Yes",
+    "Answers": "Note forwarded to Client or QA team."
+  },
+  {
+    "Questions": "State whether a note regarding VDM workflow completion has been included if applicable.",
+    "Response": "Yes",
+    "Answers": "VDM workflow completion note included."
+  },
+  {
+    "Questions": "Indicate if the request includes references to page dependencies.",
+    "Response": "Yes",
+    "Answers": "Page dependencies checked and noted."
+  },
+  {
+    "Questions": "Make sure comments from Hold or Clarification stages are accessible to all stakeholders.",
+    "Response": "Yes",
+    "Answers": "Comments from Hold or Clarification stages verified accessible to all stakeholders."
+  },
+  {
+    "Questions": "Confirm the assignee is properly designated after advancing to the next stage.",
+    "Response": "Yes",
+    "Answers": "Assignee properly designated after advancing to next stage."
+  },
+  {
+    "Questions": "Verify that the SOP contains the appropriate labels.",
+    "Response": "Yes",
+    "Answers": "SOP verified to contain appropriate labels."
+  },
+  {
+    "Questions": "Confirm the workflow URL is correctly located in its assigned section.",
+    "Response": "Yes",
+    "Answers": "Workflow URL correctly located in assigned section."
   }
 
 ]
