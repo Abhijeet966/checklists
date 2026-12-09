@@ -128,9 +128,7 @@
     "Questions": "Verify that the SOP includes the appropriate labels.",
     "Response": "Yes",
     "Answers": "SOP verified to include appropriate labels."
-  }
-]
-[
+  },
   {
     "Questions": "Confirm that the workflow URL is included in the specified URL section.",
     "Response": "Yes",
