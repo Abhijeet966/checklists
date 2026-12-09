@@ -143,6 +143,80 @@
     "Questions": "Confirm the workflow URL is correctly located in its assigned section.",
     "Response": "Yes",
     "Answers": "Workflow URL correctly located in assigned section."
+  },{
+    "Questions": "Specify whether independent quality assurance was conducted during the builder phase.",
+    "Response": "Yes",
+    "Answers": "Independent quality assurance conducted during the builder phase."
+  },
+  {
+    "Questions": "Confirm that the text's alignment, style, size, and color comply with the approved design specifications.",
+    "Response": "No",
+    "Answers": "NA"
+  },
+  {
+    "Questions": "Identify any instances of text overlapping on mobile device screens.",
+    "Response": "No",
+    "Answers": "NA"
+  },
+  {
+    "Questions": "Look over the text for errors such as extra spaces, subscripts, superscripts, typos, or capitalization mistakes.",
+    "Response": "Yes",
+    "Answers": "Text reviewed; no typos, extra spaces, or formatting mistakes found."
+  },
+  {
+    "Questions": "Ensure the page displays the correct localized version of the text.",
+    "Response": "Yes",
+    "Answers": "Correct localized version of the text confirmed on the page."
+  },
+  {
+    "Questions": "Confirm that the text has undergone a thorough accuracy review.",
+    "Response": "Yes",
+    "Answers": "Thorough accuracy review completed and confirmed."
+  },
+  {
+    "Questions": "Ensure the workflow URL is placed in the proper section.",
+    "Response": "Yes",
+    "Answers": "Workflow URL verified in the proper section."
+  },
+  {
+    "Questions": "Mention whether the request refers to any page dependencies.",
+    "Response": "No",
+    "Answers": "No Page dependencies"
+  },
+  {
+    "Questions": "Verify correct assignment of the assignee after moving to the next stage.",
+    "Response": "Yes",
+    "Answers": "Assignee correctly assigned for the next stage."
+  },
+  {
+    "Questions": "Check the brief for completeness of all action points.",
+    "Response": "Yes",
+    "Answers": "Brief checked; all action points verified complete."
+  },
+  {
+    "Questions": "Indicate whether the next steps are documented in JIRA.",
+    "Response": "No",
+    "Answers": "NA"
+  },
+  {
+    "Questions": "Specify if a distinct note has been sent to the Client or QA team.",
+    "Response": "Yes",
+    "Answers": "Distinct note sent to Client or QA team."
+  },
+  {
+    "Questions": "Ensure comments from Hold or Clarification stages are visible to all stakeholders.",
+    "Response": "No",
+    "Answers": "No did not keep on hold or on clarification"
+  },
+  {
+    "Questions": "Confirm the SOP includes the correct labels.",
+    "Response": "Yes",
+    "Answers": "SOP confirmed to include correct labels."
+  },
+  {
+    "Questions": "Indicate if a note about VDM workflow completion has been added when relevant.",
+    "Response": "Yes",
+    "Answers": "VDM workflow completion note added."
   }
 
 ]
