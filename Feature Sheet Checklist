@@ -103,5 +103,70 @@
     "Questions": "Provide the Title if it exists.",
     "Response": "Yes",
     "Answers": "Title verified and provided."
+  },
+{
+    "Questions": "Is there an available defaultLocaleDescription?",
+    "Response": "Yes",
+    "Answers": "defaultLocaleDescription confirmed available."
+  },
+  {
+    "Questions": "Confirm inclusion of the feature-id.",
+    "Response": "Yes",
+    "Answers": "feature-id confirmed included."
+  },
+  {
+    "Questions": "Confirm whether the 'isKeyFeature' value is set.",
+    "Response": "Yes",
+    "Answers": "'isKeyFeature' value confirmed set."
+  },
+  {
+    "Questions": "Provide the Title if it has been entered.",
+    "Response": "Yes",
+    "Answers": "Title confirmed and provided."
+  },
+  {
+    "Questions": "Indicate whether a Disclaimer has been added.",
+    "Response": "Yes",
+    "Answers": "Disclaimer confirmed added."
+  },
+  {
+    "Questions": "Is the uniqueNameplateKey currently present?",
+    "Response": "Yes",
+    "Answers": "uniqueNameplateKey verified present."
+  },
+  {
+    "Questions": "Are image screenshots accessible?",
+    "Response": "Yes",
+    "Answers": "Image screenshots confirmed accessible."
+  },
+  {
+    "Questions": "Verify the provision of package details.",
+    "Response": "Yes",
+    "Answers": "Package details verified provided."
+  },
+  {
+    "Questions": "Verify assignment of the categories-id.",
+    "Response": "Yes",
+    "Answers": "categories-id assignment verified."
+  },
+  {
+    "Questions": "Are QGSSP values currently available?",
+    "Response": "Yes",
+    "Answers": "QGSSP values confirmed available."
+  },
+  {
+    "Questions": "Has the featureLocation been clearly specified?",
+    "Response": "Yes",
+    "Answers": "featureLocation clearly specified."
+  },
+  {
+    "Questions": "Confirm if Interior/Exterior designations are included.",
+    "Response": "Yes",
+    "Answers": "Interior/Exterior designations confirmed included."
+  },
+  {
+    "Questions": "Specify if image URLs (images.imgUrl) are included.",
+    "Response": "Yes",
+    "Answers": "Image URLs (images.imgUrl) confirmed included."
   }
 ]
