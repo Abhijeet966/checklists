@@ -128,5 +128,45 @@
     "Questions": "Provide the Title if it exists.",
     "Response": "Yes",
     "Answers": "Title verified and provided."
+  },
+{
+    "Questions": "Verify correct assignee allocation after advancing to the next stage.",
+    "Response": "Yes",
+    "Answers": "Assignee correctly allocated after advancing to next stage."
+  },
+  {
+    "Questions": "Specify if a note has been forwarded to the client as needed.",
+    "Response": "Yes",
+    "Answers": "Note forwarded to the client as needed."
+  },
+  {
+    "Questions": "State if documentation of VDM workflow completion is present when relevant.",
+    "Response": "Yes",
+    "Answers": "Documentation of VDM workflow completion verified present."
+  },
+  {
+    "Questions": "State whether the next steps are recorded in JIRA where applicable.",
+    "Response": "Yes",
+    "Answers": "Next steps recorded in Jira."
+  },
+  {
+    "Questions": "Confirm accessibility of comments from Hold or Clarification stages to all users.",
+    "Response": "Yes",
+    "Answers": "Comments from Hold or Clarification stages accessible to all users."
+  },
+  {
+    "Questions": "Ensure the brief comprehensively addresses all action items.",
+    "Response": "Yes",
+    "Answers": "Brief comprehensively addresses all action items."
+  },
+  {
+    "Questions": "Mention if the request includes references to page dependencies.",
+    "Response": "Yes",
+    "Answers": "Page dependencies checked and noted."
+  },
+  {
+    "Questions": "Confirm inclusion of the workflow URL in the specified URL section.",
+    "Response": "Yes",
+    "Answers": "Workflow URL confirmed in the specified URL section."
   }
 ]
