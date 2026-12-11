@@ -63,5 +63,70 @@
 "Questions": "Was a Disclaimer added?",
 "Response": "Yes",
 "Answers": "A disclaimer has been added for the feature; the disclaimer is available."
-}
+},
+{
+    "Questions": "Describe the featureLocation if set.",
+    "Response": "Yes",
+    "Answers": "featureLocation verified and described."
+  },
+  {
+    "Questions": "Verify the provision of image screenshots.",
+    "Response": "Yes",
+    "Answers": "Image screenshots provided and verified."
+  },
+  {
+    "Questions": "Verify if QGSSP values are present.",
+    "Response": "Yes",
+    "Answers": "QGSSP values confirmed present."
+  },
+  {
+    "Questions": "Confirm assignment of Interior/Exterior designations.",
+    "Response": "Yes",
+    "Answers": "Interior/Exterior designations correctly assigned."
+  },
+  {
+    "Questions": "List image URLs (images.imgUrl) if included.",
+    "Response": "Yes",
+    "Answers": "Image URLs (images.imgUrl) verified and listed."
+  },
+  {
+    "Questions": "State if a Disclaimer is provided.",
+    "Response": "Yes",
+    "Answers": "Disclaimer provided and verified."
+  },
+  {
+    "Questions": "Check for the existence of a defaultLocaleDescription.",
+    "Response": "Yes",
+    "Answers": "defaultLocaleDescription checked and confirmed."
+  },
+  {
+    "Questions": "Indicate accessibility of the uniqueNameplateKey.",
+    "Response": "Yes",
+    "Answers": "uniqueNameplateKey confirmed accessible."
+  },
+  {
+    "Questions": "Confirm the inclusion of package details.",
+    "Response": "Yes",
+    "Answers": "Package details verified and included."
+  },
+  {
+    "Questions": "Verify if the 'isKeyFeature' value is assigned.",
+    "Response": "Yes",
+    "Answers": "'isKeyFeature' value verified assigned."
+  },
+  {
+    "Questions": "Enter the feature-id if available.",
+    "Response": "Yes",
+    "Answers": "feature-id verified and entered."
+  },
+  {
+    "Questions": "Confirm assignment of the categories-id.",
+    "Response": "Yes",
+    "Answers": "categories-id confirmed assigned."
+  },
+  {
+    "Questions": "Provide the Title if it exists.",
+    "Response": "Yes",
+    "Answers": "Title verified and provided."
+  }
 ]
